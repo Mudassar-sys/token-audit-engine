@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-17-14383572.json",
+  "latest": "2026-12-18-c480b333.json",
   "snapshots": [
     {
       "file": "2026-10-29-aa992e3f.json",
@@ -459,6 +459,15 @@
       "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/f1b97274619f7894d5592c9d861434da7ddae939/model_prices_and_context_window.json",
       "fetchedAt": "2026-12-17T05:21:48.186Z",
       "models": 7428
+    },
+    {
+      "file": "2026-12-18-c480b333.json",
+      "date": "2026-12-18",
+      "commit": "d2065ca1f136a828e692005bd008c74c7d7acb59",
+      "sha256": "c480b333dd3575d1332b2c5c75c8a118f0d8ce641d024acc90d8ed394dc7e42b",
+      "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/d2065ca1f136a828e692005bd008c74c7d7acb59/model_prices_and_context_window.json",
+      "fetchedAt": "2026-12-18T05:21:43.974Z",
+      "models": 7454
     }
   ]
 }
